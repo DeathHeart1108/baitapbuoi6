@@ -1,0 +1,15 @@
+D:\hocne\visual\ptb2\baitapbuoi6\baitapbuoi6\bin\Debug\baitapbuoi6.exe.config
+D:\hocne\visual\ptb2\baitapbuoi6\baitapbuoi6\bin\Debug\baitapbuoi6.exe
+D:\hocne\visual\ptb2\baitapbuoi6\baitapbuoi6\bin\Debug\baitapbuoi6.pdb
+D:\hocne\visual\ptb2\baitapbuoi6\baitapbuoi6\bin\Debug\EntityFramework.dll
+D:\hocne\visual\ptb2\baitapbuoi6\baitapbuoi6\bin\Debug\EntityFramework.SqlServer.dll
+D:\hocne\visual\ptb2\baitapbuoi6\baitapbuoi6\bin\Debug\EntityFramework.xml
+D:\hocne\visual\ptb2\baitapbuoi6\baitapbuoi6\bin\Debug\EntityFramework.SqlServer.xml
+D:\hocne\visual\ptb2\baitapbuoi6\baitapbuoi6\obj\Debug\baitapbuoi6.csproj.AssemblyReference.cache
+D:\hocne\visual\ptb2\baitapbuoi6\baitapbuoi6\obj\Debug\baitapbuoi6.Form1.resources
+D:\hocne\visual\ptb2\baitapbuoi6\baitapbuoi6\obj\Debug\baitapbuoi6.Properties.Resources.resources
+D:\hocne\visual\ptb2\baitapbuoi6\baitapbuoi6\obj\Debug\baitapbuoi6.csproj.GenerateResource.cache
+D:\hocne\visual\ptb2\baitapbuoi6\baitapbuoi6\obj\Debug\baitapbuoi6.csproj.CoreCompileInputs.cache
+D:\hocne\visual\ptb2\baitapbuoi6\baitapbuoi6\obj\Debug\baitapbu.A1515B25.Up2Date
+D:\hocne\visual\ptb2\baitapbuoi6\baitapbuoi6\obj\Debug\baitapbuoi6.exe
+D:\hocne\visual\ptb2\baitapbuoi6\baitapbuoi6\obj\Debug\baitapbuoi6.pdb
